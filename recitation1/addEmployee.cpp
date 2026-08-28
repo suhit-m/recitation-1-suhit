@@ -14,4 +14,5 @@ int addAnEmployee(employee arr[], string name, string birthday, string emailid, 
             return i;
         }
     }
+    return -1;
 }
