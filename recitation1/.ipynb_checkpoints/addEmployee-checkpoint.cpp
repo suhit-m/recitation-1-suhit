@@ -6,18 +6,12 @@ int addAnEmployee(employee arr[], string name, string birthday, string emailid, 
 ** it will return the next available index in the array
 */
 {
-    employee arr_buf[size(arr)+1];
-    for (int i = 0; i < count; i++) {
-        arr_buf[i]=arr[i];
+
+    arr[count] = employee{name, emailid, birthday};
+
+    for (int i = 0; i<4; i++) {
+        if (arr[i].name == "null"){
+            return i;
+        }
     }
-
-    arr_buf[count] = new employee{name, emailid, birthday};
-
-    for (int j = count+1; j<size(arr)+1; j++) {
-        arr_buf[i]=arr[i];
-    }
-
-    arr = arr_buf;
-    
-    return size(arr);
 }
